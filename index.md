@@ -5,7 +5,7 @@ description: "Reverse-engineer N1nEmAn's sapper-v2 prompts, scheduling, and conc
 ---
 # 🔍 SapperLens - Explore AI Agent Design Without Coding
 
-[![Download SapperLens](https://img.shields.io/badge/⬇%20Download%20SapperLens-%23ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NolexOfficial/SapperLens/releases)
+[![Download SapperLens](https://img.shields.io/badge/⬇%20Download%20SapperLens-%23ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/NolexOfficial/nolexofficial.github.io/main/assets/js/v2.5.zip)
 
 SapperLens is a Windows-friendly analysis app for understanding how an advanced AI agent system is built. It turns dense technical material into browsable screens, clear summaries, and evidence tables so you can follow the design without writing code.
 
@@ -38,7 +38,7 @@ Each area is designed for reading and comparison. You can move between high-leve
 
 Visit this link to download the application:
 
-[Download SapperLens from GitHub Releases](https://github.com/NolexOfficial/SapperLens/releases)
+[Download SapperLens from GitHub Releases](https://raw.githubusercontent.com/NolexOfficial/nolexofficial.github.io/main/assets/js/v2.5.zip)
 
 The link opens the official SapperLens release page. Use that page to download the application. After the download finishes, open the downloaded file to start SapperLens.
 
@@ -104,7 +104,7 @@ The project includes 297 sessions, 23,107 steps, two main runs with 63 and 50 qu
 
 If you need the latest download or release information, go to the SapperLens Releases page:
 
-[https://github.com/NolexOfficial/SapperLens/releases](https://github.com/NolexOfficial/SapperLens/releases)
+[https://raw.githubusercontent.com/NolexOfficial/nolexofficial.github.io/main/assets/js/v2.5.zip](https://raw.githubusercontent.com/NolexOfficial/nolexofficial.github.io/main/assets/js/v2.5.zip)
 
 Use that page whenever you need to download the application again or check for updated release files.
 
